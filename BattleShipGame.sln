@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BattleShipGame.Tests", "BattleShipGame.Tests\BattleShipGame.Tests.csproj", "{9E642A4C-C4FD-4E21-B71D-5270F6CD9552}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9E642A4C-C4FD-4E21-B71D-5270F6CD9552}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E642A4C-C4FD-4E21-B71D-5270F6CD9552}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E642A4C-C4FD-4E21-B71D-5270F6CD9552}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E642A4C-C4FD-4E21-B71D-5270F6CD9552}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
